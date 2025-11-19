@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+.todo-container {
+  width: 90%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-section input, .input-section button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+}
+
+#taskInput {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+#taskDate {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+#addTaskBtn {
+  background: linear-gradient(90deg, #00ffff, #00bfff);
+  color: #000;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#addTaskBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #00ffff;
+}
+
+.search-bar {
+  margin: 10px 0 20px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.15);
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+.task-text {
+  flex: 1;
+  text-align: left;
+}
+
+.task-date {
+  font-size: 0.8rem;
+  color: #ccc;
+  margin-top: 3px;
+}
+
+.task-actions button {
+  background: transparent;
+  border: none;
+  color: #00ffff;
+  font-size: 1.1rem;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-actions button:hover {
+  color: #ff007f;
+  transform: scale(1.2);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-thumb {
+  background: #00ffff;
+  border-radius: 10px;
+}
